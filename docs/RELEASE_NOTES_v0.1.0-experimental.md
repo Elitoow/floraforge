@@ -22,4 +22,4 @@ LOD1 triangle reduction is 33.33%–79.46%; LOD2 reduction is 66.67%–93.47%, d
 
 ## License and provenance
 
-Original FloraForge source code is licensed under MIT. The license scope excludes generated non-code assets and third-party tools; see `docs/LICENSE_SCOPE.md` and `THIRD_PARTY_NOTICES.md`. The owner authorized redistribution of the included synthetic presets and resources. Development was AI-assisted under the owner's direction; line-by-line attribution is not available. Historical private generators and project assets are not included.
+Original executable FloraForge code is licensed under MIT. The license excludes the eight preset parameter datasets, generated resources, examples, captures, favicon, and third-party tools; see `docs/LICENSE_SCOPE.md` and `THIRD_PARTY_NOTICES.md`. The owner authorized redistribution of the included synthetic presets and resources in this distribution. Development was AI-assisted under the owner's direction; line-by-line attribution is not available. Historical private generators and project assets are not included.
