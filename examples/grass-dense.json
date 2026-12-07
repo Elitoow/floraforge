@@ -1,0 +1,23 @@
+{
+  "schema": "floraforge.project",
+  "version": 1,
+  "units": "meters",
+  "parameters": {
+    "height": 1.05,
+    "trunkDiameter": 0.02,
+    "taper": 0.12,
+    "branches": 8,
+    "depth": 2,
+    "branchLength": 0.9,
+    "branchAngle": 22,
+    "curvature": 0.85,
+    "canopySpread": 0.88,
+    "canopyDistribution": 0.55,
+    "foliageDensity": 0.65,
+    "variation": 0.5,
+    "meshResolution": 6,
+    "family": "grass",
+    "seed": "grass-dense",
+    "units": "meters"
+  }
+}

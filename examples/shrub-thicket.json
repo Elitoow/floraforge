@@ -1,0 +1,23 @@
+{
+  "schema": "floraforge.project",
+  "version": 1,
+  "units": "meters",
+  "parameters": {
+    "height": 2.4,
+    "trunkDiameter": 0.055,
+    "taper": 0.54,
+    "branches": 5,
+    "depth": 2,
+    "branchLength": 1.05,
+    "branchAngle": 35,
+    "curvature": 0.22,
+    "canopySpread": 1.15,
+    "canopyDistribution": 0.43,
+    "foliageDensity": 0.63,
+    "variation": 0.48,
+    "meshResolution": 7,
+    "family": "shrub",
+    "seed": "shrub-thicket",
+    "units": "meters"
+  }
+}

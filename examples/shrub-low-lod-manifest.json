@@ -1,0 +1,75 @@
+{
+  "schema": "floraforge.lod-manifest",
+  "version": 1,
+  "family": "shrub",
+  "seed": "shrub-low",
+  "units": "meters",
+  "selection": {
+    "type": "distance-threshold-with-hysteresis",
+    "thresholdsMeters": [
+      18,
+      48
+    ],
+    "hysteresisMeters": 2,
+    "note": "Illustrative viewer policy; tune thresholds for the target application."
+  },
+  "levels": [
+    {
+      "level": "LOD0",
+      "file": "shrub-shrub-low-lod0.glb",
+      "vertices": 11033,
+      "triangles": 4044,
+      "reductionPercent": 0,
+      "bounds": {
+        "min": {
+          "x": -0.9078358078960688,
+          "y": 0,
+          "z": -0.8210716101966666
+        },
+        "max": {
+          "x": 0.9105509839597036,
+          "y": 1.65,
+          "z": 0.8199054869424951
+        }
+      }
+    },
+    {
+      "level": "LOD1",
+      "file": "shrub-shrub-low-lod1.glb",
+      "vertices": 1313,
+      "triangles": 834,
+      "reductionPercent": 79.38,
+      "bounds": {
+        "min": {
+          "x": -0.9161067484424966,
+          "y": 0,
+          "z": -0.824284815926172
+        },
+        "max": {
+          "x": 0.9183977500162436,
+          "y": 1.65,
+          "z": 0.8241727121719713
+        }
+      }
+    },
+    {
+      "level": "LOD2",
+      "file": "shrub-shrub-low-lod2.glb",
+      "vertices": 615,
+      "triangles": 302,
+      "reductionPercent": 92.53,
+      "bounds": {
+        "min": {
+          "x": -0.9293995274759725,
+          "y": 0,
+          "z": -0.8316177927739858
+        },
+        "max": {
+          "x": 0.91762877916468,
+          "y": 1.65,
+          "z": 0.8320859842747342
+        }
+      }
+    }
+  ]
+}

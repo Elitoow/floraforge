@@ -1,0 +1,97 @@
+{
+  "schema": "floraforge.geometry-report",
+  "version": 1,
+  "family": "conifer",
+  "seed": "conifer-tiered",
+  "units": "meters",
+  "validation": {
+    "isValid": true,
+    "errors": []
+  },
+  "levels": [
+    {
+      "lod": 0,
+      "vertices": 20360,
+      "triangles": 21472,
+      "reductionPercent": 0,
+      "bounds": {
+        "min": {
+          "x": -2.6651196273516473,
+          "y": 0,
+          "z": -2.7551882389300073
+        },
+        "max": {
+          "x": 2.5942874305324835,
+          "y": 12,
+          "z": 2.782766138584472
+        }
+      },
+      "validation": {
+        "isValid": true,
+        "errors": [],
+        "openSurfaceMaterials": [
+          "leaves",
+          "grass"
+        ]
+      }
+    },
+    {
+      "lod": 1,
+      "vertices": 7890,
+      "triangles": 9858,
+      "reductionPercent": 54.09,
+      "bounds": {
+        "min": {
+          "x": -2.6896371226985085,
+          "y": 0,
+          "z": -2.7695016526042595
+        },
+        "max": {
+          "x": 2.6225883960257153,
+          "y": 12,
+          "z": 2.7989070566903043
+        }
+      },
+      "validation": {
+        "isValid": true,
+        "errors": [],
+        "openSurfaceMaterials": [
+          "leaves",
+          "grass"
+        ]
+      }
+    },
+    {
+      "lod": 2,
+      "vertices": 1736,
+      "triangles": 1500,
+      "reductionPercent": 93.01,
+      "bounds": {
+        "min": {
+          "x": -2.9356846513478403,
+          "y": 0,
+          "z": -2.7960448817596766
+        },
+        "max": {
+          "x": 2.849495712244948,
+          "y": 12,
+          "z": 2.828839265582765
+        }
+      },
+      "validation": {
+        "isValid": true,
+        "errors": [],
+        "openSurfaceMaterials": [
+          "leaves",
+          "grass"
+        ]
+      }
+    }
+  ],
+  "performanceBenchmark": null,
+  "notes": [
+    "Counts describe generated mesh data only; they are not an FPS or memory benchmark.",
+    "Leaves and grass blades are intentional open surfaces.",
+    "This experimental geometry is not botanically validated."
+  ]
+}

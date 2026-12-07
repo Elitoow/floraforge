@@ -1,0 +1,75 @@
+{
+  "schema": "floraforge.lod-manifest",
+  "version": 1,
+  "family": "shrub",
+  "seed": "shrub-thicket",
+  "units": "meters",
+  "selection": {
+    "type": "distance-threshold-with-hysteresis",
+    "thresholdsMeters": [
+      18,
+      48
+    ],
+    "hysteresisMeters": 2,
+    "note": "Illustrative viewer policy; tune thresholds for the target application."
+  },
+  "levels": [
+    {
+      "level": "LOD0",
+      "file": "shrub-shrub-thicket-lod0.glb",
+      "vertices": 9664,
+      "triangles": 3534,
+      "reductionPercent": 0,
+      "bounds": {
+        "min": {
+          "x": -0.805758892295676,
+          "y": 0,
+          "z": -0.8599069463222574
+        },
+        "max": {
+          "x": 0.8694709069514963,
+          "y": 2.4,
+          "z": 0.8533125552513107
+        }
+      }
+    },
+    {
+      "level": "LOD1",
+      "file": "shrub-shrub-thicket-lod1.glb",
+      "vertices": 1147,
+      "triangles": 726,
+      "reductionPercent": 79.46,
+      "bounds": {
+        "min": {
+          "x": -0.816105923728243,
+          "y": 0,
+          "z": -0.8653671000563011
+        },
+        "max": {
+          "x": 0.8795561674009461,
+          "y": 2.4,
+          "z": 0.859080741953061
+        }
+      }
+    },
+    {
+      "level": "LOD2",
+      "file": "shrub-shrub-thicket-lod2.glb",
+      "vertices": 537,
+      "triangles": 263,
+      "reductionPercent": 92.56,
+      "bounds": {
+        "min": {
+          "x": -0.832735326601287,
+          "y": 0,
+          "z": -0.8754925750187997
+        },
+        "max": {
+          "x": 0.8718708204132054,
+          "y": 2.4,
+          "z": 0.8697774426088385
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "floraforge.lod-manifest",
+  "version": 1,
+  "family": "grass",
+  "seed": "grass-dense",
+  "units": "meters",
+  "selection": {
+    "type": "distance-threshold-with-hysteresis",
+    "thresholdsMeters": [
+      18,
+      48
+    ],
+    "hysteresisMeters": 2,
+    "note": "Illustrative viewer policy; tune thresholds for the target application."
+  },
+  "levels": [
+    {
+      "level": "LOD0",
+      "file": "grass-grass-dense-lod0.glb",
+      "vertices": 3264,
+      "triangles": 1632,
+      "reductionPercent": 0,
+      "bounds": {
+        "min": {
+          "x": -0.6681413778928714,
+          "y": 0,
+          "z": -0.6912165410753245
+        },
+        "max": {
+          "x": 0.5870155880919251,
+          "y": 1.05,
+          "z": 0.7118473166754637
+        }
+      }
+    },
+    {
+      "level": "LOD1",
+      "file": "grass-grass-dense-lod1.glb",
+      "vertices": 2176,
+      "triangles": 1088,
+      "reductionPercent": 33.33,
+      "bounds": {
+        "min": {
+          "x": -0.6681413778928714,
+          "y": 0,
+          "z": -0.6912165410753245
+        },
+        "max": {
+          "x": 0.5870155880919251,
+          "y": 1.05,
+          "z": 0.7118473166754637
+        }
+      }
+    },
+    {
+      "level": "LOD2",
+      "file": "grass-grass-dense-lod2.glb",
+      "vertices": 1088,
+      "triangles": 544,
+      "reductionPercent": 66.67,
+      "bounds": {
+        "min": {
+          "x": -0.6681413778928714,
+          "y": 0,
+          "z": -0.6912165410753245
+        },
+        "max": {
+          "x": 0.5870155880919251,
+          "y": 1.05,
+          "z": 0.7118473166754637
+        }
+      }
+    }
+  ]
+}

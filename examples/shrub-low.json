@@ -1,0 +1,23 @@
+{
+  "schema": "floraforge.project",
+  "version": 1,
+  "units": "meters",
+  "parameters": {
+    "height": 1.65,
+    "trunkDiameter": 0.055,
+    "taper": 0.54,
+    "branches": 6,
+    "depth": 2,
+    "branchLength": 0.72,
+    "branchAngle": 35,
+    "curvature": 0.22,
+    "canopySpread": 1.2,
+    "canopyDistribution": 0.43,
+    "foliageDensity": 0.72,
+    "variation": 0.48,
+    "meshResolution": 7,
+    "family": "shrub",
+    "seed": "shrub-low",
+    "units": "meters"
+  }
+}

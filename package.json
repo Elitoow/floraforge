@@ -1,0 +1,20 @@
+{
+  "name": "floraforge-private-candidate",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/**/*.test.mjs",
+    "check": "node scripts/check-syntax.mjs",
+    "examples": "node scripts/build-examples.mjs",
+    "lod:gate": "node scripts/build-lod-gate-report.mjs",
+    "measure": "node scripts/measure-generation.mjs",
+    "pages:stage": "node scripts/build-pages.mjs",
+    "validate:khronos": "node scripts/validate-glb-khronos.mjs",
+    "test:browser": "node scripts/browser-validate.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "gltf-validator": "2.0.0-dev.3.10",
+    "playwright": "1.65.2"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema": "floraforge.geometry-report",
+  "version": 1,
+  "family": "grass",
+  "seed": "grass-meadow",
+  "units": "meters",
+  "validation": {
+    "isValid": true,
+    "errors": []
+  },
+  "levels": [
+    {
+      "lod": 0,
+      "vertices": 2940,
+      "triangles": 1470,
+      "reductionPercent": 0,
+      "bounds": {
+        "min": {
+          "x": -0.6277155999132242,
+          "y": 0,
+          "z": -0.6696914359488912
+        },
+        "max": {
+          "x": 0.5928354274381707,
+          "y": 1.3499999999999999,
+          "z": 0.5390804928202564
+        }
+      },
+      "validation": {
+        "isValid": true,
+        "errors": [],
+        "openSurfaceMaterials": [
+          "leaves",
+          "grass"
+        ]
+      }
+    },
+    {
+      "lod": 1,
+      "vertices": 1960,
+      "triangles": 980,
+      "reductionPercent": 33.33,
+      "bounds": {
+        "min": {
+          "x": -0.6277155999132242,
+          "y": 0,
+          "z": -0.6696914359488912
+        },
+        "max": {
+          "x": 0.5928354274381707,
+          "y": 1.3499999999999999,
+          "z": 0.5390804928202564
+        }
+      },
+      "validation": {
+        "isValid": true,
+        "errors": [],
+        "openSurfaceMaterials": [
+          "leaves",
+          "grass"
+        ]
+      }
+    },
+    {
+      "lod": 2,
+      "vertices": 980,
+      "triangles": 490,
+      "reductionPercent": 66.67,
+      "bounds": {
+        "min": {
+          "x": -0.6277155999132242,
+          "y": 0,
+          "z": -0.6696914359488912
+        },
+        "max": {
+          "x": 0.5928354274381707,
+          "y": 1.3499999999999999,
+          "z": 0.5390804928202564
+        }
+      },
+      "validation": {
+        "isValid": true,
+        "errors": [],
+        "openSurfaceMaterials": [
+          "leaves",
+          "grass"
+        ]
+      }
+    }
+  ],
+  "performanceBenchmark": null,
+  "notes": [
+    "Counts describe generated mesh data only; they are not an FPS or memory benchmark.",
+    "Leaves and grass blades are intentional open surfaces.",
+    "This experimental geometry is not botanically validated."
+  ]
+}

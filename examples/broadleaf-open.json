@@ -1,0 +1,23 @@
+{
+  "schema": "floraforge.project",
+  "version": 1,
+  "units": "meters",
+  "parameters": {
+    "height": 8.5,
+    "trunkDiameter": 0.34,
+    "taper": 0.68,
+    "branches": 6,
+    "depth": 3,
+    "branchLength": 3.4,
+    "branchAngle": 39,
+    "curvature": 0.24,
+    "canopySpread": 3.4,
+    "canopyDistribution": 0.46,
+    "foliageDensity": 0.56,
+    "variation": 0.42,
+    "meshResolution": 9,
+    "family": "broadleaf",
+    "seed": "broadleaf-open",
+    "units": "meters"
+  }
+}

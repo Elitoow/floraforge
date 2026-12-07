@@ -1,0 +1,23 @@
+{
+  "schema": "floraforge.project",
+  "version": 1,
+  "units": "meters",
+  "parameters": {
+    "height": 1.35,
+    "trunkDiameter": 0.02,
+    "taper": 0.12,
+    "branches": 7,
+    "depth": 2,
+    "branchLength": 0.9,
+    "branchAngle": 18,
+    "curvature": 0.72,
+    "canopySpread": 0.72,
+    "canopyDistribution": 0.55,
+    "foliageDensity": 0.68,
+    "variation": 0.5,
+    "meshResolution": 6,
+    "family": "grass",
+    "seed": "grass-meadow",
+    "units": "meters"
+  }
+}

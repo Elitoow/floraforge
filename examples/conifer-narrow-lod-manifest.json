@@ -1,0 +1,75 @@
+{
+  "schema": "floraforge.lod-manifest",
+  "version": 1,
+  "family": "conifer",
+  "seed": "conifer-narrow",
+  "units": "meters",
+  "selection": {
+    "type": "distance-threshold-with-hysteresis",
+    "thresholdsMeters": [
+      18,
+      48
+    ],
+    "hysteresisMeters": 2,
+    "note": "Illustrative viewer policy; tune thresholds for the target application."
+  },
+  "levels": [
+    {
+      "level": "LOD0",
+      "file": "conifer-conifer-narrow-lod0.glb",
+      "vertices": 17704,
+      "triangles": 18496,
+      "reductionPercent": 0,
+      "bounds": {
+        "min": {
+          "x": -2.1067350170115042,
+          "y": 0,
+          "z": -1.930758926637287
+        },
+        "max": {
+          "x": 2.0149051576453143,
+          "y": 14,
+          "z": 1.9152870458404336
+        }
+      }
+    },
+    {
+      "level": "LOD1",
+      "file": "conifer-conifer-narrow-lod1.glb",
+      "vertices": 6794,
+      "triangles": 8470,
+      "reductionPercent": 54.21,
+      "bounds": {
+        "min": {
+          "x": -2.1317171503778782,
+          "y": 0,
+          "z": -1.944852955068411
+        },
+        "max": {
+          "x": 2.0380255566872743,
+          "y": 14,
+          "z": 1.9137920350028148
+        }
+      }
+    },
+    {
+      "level": "LOD2",
+      "file": "conifer-conifer-narrow-lod2.glb",
+      "vertices": 1502,
+      "triangles": 1294,
+      "reductionPercent": 93,
+      "bounds": {
+        "min": {
+          "x": -2.1718675996236367,
+          "y": 0,
+          "z": -2.2182011455653243
+        },
+        "max": {
+          "x": 2.277242727733143,
+          "y": 14,
+          "z": 2.3939792286359056
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "floraforge.lod-manifest",
+  "version": 1,
+  "family": "broadleaf",
+  "seed": "broadleaf-open",
+  "units": "meters",
+  "selection": {
+    "type": "distance-threshold-with-hysteresis",
+    "thresholdsMeters": [
+      18,
+      48
+    ],
+    "hysteresisMeters": 2,
+    "note": "Illustrative viewer policy; tune thresholds for the target application."
+  },
+  "levels": [
+    {
+      "level": "LOD0",
+      "file": "broadleaf-broadleaf-open-lod0.glb",
+      "vertices": 11229,
+      "triangles": 5564,
+      "reductionPercent": 0,
+      "bounds": {
+        "min": {
+          "x": -3.786019302757221,
+          "y": 0,
+          "z": -3.5798978814397415
+        },
+        "max": {
+          "x": 3.8060156020755964,
+          "y": 8.5,
+          "z": 3.5801088340138967
+        }
+      }
+    },
+    {
+      "level": "LOD1",
+      "file": "broadleaf-broadleaf-open-lod1.glb",
+      "vertices": 1917,
+      "triangles": 1732,
+      "reductionPercent": 68.87,
+      "bounds": {
+        "min": {
+          "x": -3.8122971257469693,
+          "y": 0,
+          "z": -3.5969731994026186
+        },
+        "max": {
+          "x": 3.8365414867057916,
+          "y": 8.5,
+          "z": 3.593201404357355
+        }
+      }
+    },
+    {
+      "level": "LOD2",
+      "file": "broadleaf-broadleaf-open-lod2.glb",
+      "vertices": 667,
+      "triangles": 374,
+      "reductionPercent": 93.28,
+      "bounds": {
+        "min": {
+          "x": -3.854529964022464,
+          "y": 0,
+          "z": -3.628638187776815
+        },
+        "max": {
+          "x": 3.817288952372993,
+          "y": 8.5,
+          "z": 4.450281657276155
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema": "floraforge.geometry-report",
+  "version": 1,
+  "family": "broadleaf",
+  "seed": "broadleaf-tall",
+  "units": "meters",
+  "validation": {
+    "isValid": true,
+    "errors": []
+  },
+  "levels": [
+    {
+      "lod": 0,
+      "vertices": 12957,
+      "triangles": 6140,
+      "reductionPercent": 0,
+      "bounds": {
+        "min": {
+          "x": -4.395370218261753,
+          "y": 0,
+          "z": -4.290032575476293
+        },
+        "max": {
+          "x": 4.352129235926376,
+          "y": 11,
+          "z": 3.7565960027701233
+        }
+      },
+      "validation": {
+        "isValid": true,
+        "errors": [],
+        "openSurfaceMaterials": [
+          "leaves",
+          "grass"
+        ]
+      }
+    },
+    {
+      "lod": 1,
+      "vertices": 2097,
+      "triangles": 1822,
+      "reductionPercent": 70.33,
+      "bounds": {
+        "min": {
+          "x": -4.435520716894824,
+          "y": 0,
+          "z": -4.311569223684775
+        },
+        "max": {
+          "x": 4.392255075012474,
+          "y": 11,
+          "z": 3.778504323640952
+        }
+      },
+      "validation": {
+        "isValid": true,
+        "errors": [],
+        "openSurfaceMaterials": [
+          "leaves",
+          "grass"
+        ]
+      }
+    },
+    {
+      "lod": 2,
+      "vertices": 748,
+      "triangles": 401,
+      "reductionPercent": 93.47,
+      "bounds": {
+        "min": {
+          "x": -4.500049255507497,
+          "y": 0,
+          "z": -4.351507438400503
+        },
+        "max": {
+          "x": 4.283624519481322,
+          "y": 11,
+          "z": 3.9292438394404847
+        }
+      },
+      "validation": {
+        "isValid": true,
+        "errors": [],
+        "openSurfaceMaterials": [
+          "leaves",
+          "grass"
+        ]
+      }
+    }
+  ],
+  "performanceBenchmark": null,
+  "notes": [
+    "Counts describe generated mesh data only; they are not an FPS or memory benchmark.",
+    "Leaves and grass blades are intentional open surfaces.",
+    "This experimental geometry is not botanically validated."
+  ]
+}

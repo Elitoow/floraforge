@@ -1,0 +1,23 @@
+{
+  "schema": "floraforge.project",
+  "version": 1,
+  "units": "meters",
+  "parameters": {
+    "height": 14,
+    "trunkDiameter": 0.38,
+    "taper": 0.76,
+    "branches": 6,
+    "depth": 3,
+    "branchLength": 2.5,
+    "branchAngle": 47,
+    "curvature": 0.16,
+    "canopySpread": 2.4,
+    "canopyDistribution": 0.62,
+    "foliageDensity": 0.4,
+    "variation": 0.35,
+    "meshResolution": 8,
+    "family": "conifer",
+    "seed": "conifer-narrow",
+    "units": "meters"
+  }
+}
