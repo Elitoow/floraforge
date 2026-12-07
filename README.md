@@ -2,7 +2,7 @@
 
 **A browser-based procedural vegetation generation, LOD visualization and geometry toolkit for game development.**
 
-FloraForge is a private experimental PAVI Lab project. It creates real tree, shrub, and grass geometry locally in the browser from deterministic parameters and a seed. It provides three measurable mesh LODs per specimen and exports independent GLB files plus a re-importable JSON project.
+FloraForge is an experimental PAVI Lab project. It creates real tree, shrub, and grass geometry locally in the browser from deterministic parameters and a seed. It provides three measurable mesh LODs per specimen and exports independent GLB files plus a re-importable JSON project.
 
 ## Run locally
 
@@ -56,7 +56,7 @@ FloraForge is not a botanically validated model or a certified vegetation tool. 
 
 ## Provenance and license
 
-This is an independent synthetic implementation. The browser runtime has no third-party package dependencies and makes no external requests. Playwright and Khronos glTF Validator are pinned development-only tools; see [third-party notices](docs/THIRD_PARTY_NOTICES.md). Historical projects were not copied into the candidate. AI assistance was used under owner direction; line-level attribution is not available. This candidate is private and has no public license applied. See [Provenance](docs/PROVENANCE.md).
+This is an independent synthetic implementation. The browser runtime has no third-party package dependencies and makes no external requests. Playwright and Khronos glTF Validator are pinned development-only tools; see [third-party notices](docs/THIRD_PARTY_NOTICES.md). Historical projects were not copied into the candidate. AI assistance was used under owner direction; line-level attribution is not available. MIT applies only to original project source code as described in [License Scope](docs/LICENSE_SCOPE.md). The owner authorized redistribution of the included synthetic presets and resources, but those non-code assets are not licensed by the source-code MIT grant. See [Provenance](docs/PROVENANCE.md) and the root [LICENSE](LICENSE).
 
 ## Português brasileiro
 
@@ -66,4 +66,4 @@ Captura real do Chromium: `captures/03h03-broadleaf.png`.
 
 Use `npm ci`, `npm test`, `npm run check`, `npm run examples`, `npm run lod:gate`, `npm run validate:khronos`, `npm run measure`, `npm run pages:stage` e `npm run test:browser`. Para os testes em Chromium, baixe o navegador com `npx playwright install chromium`. O servidor Node serve arquivos estáticos apenas em `127.0.0.1`; a aplicação não depende de API backend nem carrega recursos externos. Os testes verificam geometria, determinismo, manifests que apontam para GLBs existentes, reimportação JSON, validação Khronos dos GLBs e interação real no site estático em `/floraforge/`. Contagens de triângulos não comprovam FPS.
 
-O projeto não possui validação botânica ou em motores de jogo. Folhas e gramíneas são cartões poligonais opacos e abertos, renderizados dos dois lados. O arquivo [LOD_METRICS.csv](examples/LOD_METRICS.csv) registra os 24 GLBs; o [gate dos LODs](docs/LOD_GATE.md) mostra medidas, bounds, hashes e sobreposição projetada por preset e nível. `npm run measure` mede geração serial em Node, sem medir FPS/GPU. Nenhuma licença pública foi aplicada; o candidato permanece privado. Consulte [contrato geométrico](docs/GEOMETRY_CONTRACT.md), [LOD](docs/LODS.md), [limitações](docs/LIMITATIONS.md) e [procedência](docs/PROVENANCE.md).
+O projeto não possui validação botânica ou em motores de jogo. Folhas e gramíneas são cartões poligonais opacos e abertos, renderizados dos dois lados. O arquivo [LOD_METRICS.csv](examples/LOD_METRICS.csv) registra os 24 GLBs; o [gate dos LODs](docs/LOD_GATE.md) mostra medidas, bounds, hashes e sobreposição projetada por preset e nível. `npm run measure` mede geração serial em Node, sem medir FPS/GPU. A licença MIT cobre somente o código próprio descrito em [escopo da licença](docs/LICENSE_SCOPE.md). O proprietário autorizou redistribuir os presets e recursos sintéticos incluídos, mas esses assets não estão licenciados pela concessão MIT do código. Consulte [contrato geométrico](docs/GEOMETRY_CONTRACT.md), [LOD](docs/LODS.md), [limitações](docs/LIMITATIONS.md) e [procedência](docs/PROVENANCE.md).

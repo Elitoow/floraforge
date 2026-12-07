@@ -10,5 +10,5 @@
 - No Unity, Blender, or commercial game engine import validation has been performed.
 - No biological, forestry, manufacturing, or engineering certification is claimed.
 - Browser geometry validation does not guarantee defect-free use in downstream tools.
-- The project is private and experimental; no public license has been applied.
+- The project is experimental. The MIT license applies only to original source code under `src/`, `scripts/`, and `tests/`; see `docs/LICENSE_SCOPE.md` for generated assets and third-party exclusions.
 - The included generation timings are short, serial Node.js measurements and do not model long-running browser memory, GPU usage, or scale in a full scene.
