@@ -1,81 +1,16 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101713">
-  <meta name="description" content="A local-first procedural vegetation geometry laboratory with deterministic LODs and GLB export.">
-  <title>FloraForge — Procedural Vegetation Lab</title>
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css">
-  <script type="module" src="./src/ui/app.js?v=1"></script>
-</head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A documented Blender study in procedural vegetation generation by Elito Pavi."><title>FloraForge — Elito Pavi</title><link rel="stylesheet" href="styles.css"></head>
 <body>
-  <div class="app-shell">
-    <header class="topbar">
-      <a class="brand" href="#top" aria-label="FloraForge home">
-        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 35V17M20 23C10 23 7 17 7 9c8 0 13 3 13 11M20 19c0-9 5-14 13-14 0 8-4 14-13 14M12 35h16"/></svg></span>
-        <span><strong>FLORAFORGE</strong><small>PROCEDURAL VEGETATION TOOL</small></span>
-      </a>
-      <div class="top-meta"><span class="status-dot"></span><span>LOCAL GEOMETRY ENGINE</span><span class="divider"></span><span>v0.1 · EXPERIMENTAL</span></div>
-      <button class="icon-button" id="help-button" aria-label="Show project limitations" title="About this experiment">i</button>
-    </header>
-
-    <main id="top">
-      <section class="intro">
-        <div><div class="eyebrow"><span class="eyebrow-line"></span> VEGETATION SYSTEMS / LAB 01</div><h1>Grow geometry.<br><em>Measure every layer.</em></h1></div>
-        <p>Build deterministic plant meshes from a seed, shape their structure, then inspect the real vertex and triangle cost at each level of detail.</p>
-      </section>
-
-      <section class="workspace-grid" aria-label="Vegetation generator">
-        <aside class="control-panel panel">
-          <div class="panel-heading"><div><div class="eyebrow">01 / SPECIMEN</div><h2>Shape generator</h2></div><span class="step-count">01—04</span></div>
-          <label class="field-label" for="family-select">VEGETATION FAMILY</label>
-          <div class="select-wrap"><select id="family-select"><option value="broadleaf">Broadleaf tree</option><option value="conifer">Conifer</option><option value="shrub">Shrub</option><option value="grass">Grass clump</option></select><span>⌄</span></div>
-          <label class="field-label" for="preset-select">SYNTHETIC PRESET</label>
-          <div class="select-wrap"><select id="preset-select"></select><span>⌄</span></div>
-          <div class="seed-row"><label class="field-label" for="seed-input">DETERMINISTIC SEED</label><button class="text-button" id="random-seed">↻ RANDOMIZE</button></div>
-          <div class="seed-input-wrap"><span>#</span><input id="seed-input" value="canopy-001" maxlength="80" autocomplete="off"></div>
-          <div id="parameter-groups" class="parameter-groups"></div>
-          <div class="complexity-note"><span class="note-icon">◈</span><span><strong>Complexity guard is on</strong><small>Safe bounds limit browser memory use.</small></span></div>
-          <button class="primary-button" id="regenerate"><span>REGENERATE SPECIMEN</span><b>↗</b></button>
-          <div class="form-error" id="form-error" role="alert" aria-live="polite"></div>
-        </aside>
-
-        <section class="stage-column">
-          <div class="stage panel">
-            <div class="stage-toolbar"><div><div class="eyebrow">02 / LIVE VIEWPORT <span class="live-label"><i></i> LIVE</span></div><h2 id="specimen-title">Broadleaf tree <span>· Open crown</span></h2></div><div class="viewport-actions"><button class="tool-button active" id="view-orbit" title="Orbit view">◉ <span>ORBIT</span></button><button class="tool-button" id="view-top" title="Top view">⊙ <span>TOP</span></button><button class="tool-button" id="view-side" title="Side view">◌ <span>SIDE</span></button><span class="toolbar-divider"></span><label class="toggle-control"><input type="checkbox" id="wireframe-toggle"><span class="toggle-track"></span><span>WIREFRAME</span></label></div></div>
-            <div class="viewport-wrap"><canvas id="flora-canvas" aria-label="Interactive 3D procedural vegetation preview"></canvas><div class="viewport-label"><span>+Y / UP</span><span>METERS · RIGHT-HANDED</span></div><div class="viewport-hint">DRAG TO ORBIT <b>·</b> SCROLL TO ZOOM</div><div class="axis-indicator"><span class="axis-y">Y</span><span class="axis-x">X</span><span class="axis-z">Z</span></div></div>
-            <div class="stage-footer"><div class="seed-readout"><span class="seed-chip">SEED</span><span id="seed-readout">canopy-001</span></div><div class="stage-footer-right"><span><i class="status-dot"></i> PROCEDURAL MESH</span><span class="footer-separator"></span><span id="mesh-status">GEOMETRY VALID</span></div></div>
-          </div>
-
-          <section class="lod-panel panel">
-            <div class="lod-header"><div><div class="eyebrow">03 / LEVEL OF DETAIL</div><h2>Compare mesh cost</h2></div><div class="distance-control"><label for="distance-slider">VIEW DISTANCE</label><input type="range" id="distance-slider" min="0" max="80" step="0.1" value="12"><output id="distance-value">12.0 m</output></div></div>
-            <div class="lod-cards" id="lod-cards"></div>
-            <div class="lod-footnote"><span>↳</span> Triangle reduction describes geometry size only. It is not an FPS benchmark.</div>
-          </section>
-        </section>
-
-        <aside class="export-panel panel">
-          <div class="panel-heading"><div><div class="eyebrow">04 / OUTPUT</div><h2>Export bundle</h2></div><span class="export-icon">⇩</span></div>
-          <p class="panel-description">Take the generated specimen into your own pipeline. Every LOD is a separate file.</p>
-          <div class="export-list">
-            <button class="export-item" id="download-glb"><span class="file-badge glb">3D</span><span><strong>Current LOD · GLB</strong><small>glTF binary · PBR material groups</small></span><b>↓</b></button>
-            <button class="export-item" id="download-all-glb"><span class="file-badge glb">3D</span><span><strong>All three LODs</strong><small>LOD0 / LOD1 / LOD2 · ZIP bundle</small></span><b>↓</b></button>
-            <button class="export-item" id="download-json"><span class="file-badge json">{ }</span><span><strong>Project parameters · JSON</strong><small>Seed and geometry parameters</small></span><b>↓</b></button>
-            <button class="export-item" id="download-lod"><span class="file-badge lod">LOD</span><span><strong>LOD manifest</strong><small>File mapping, counts, bounds</small></span><b>↓</b></button>
-            <button class="export-item" id="download-report"><span class="file-badge report">Σ</span><span><strong>Geometry report</strong><small>Validation and measured counts</small></span><b>↓</b></button>
-          </div>
-          <label class="import-button" for="import-json"><span>↥</span> IMPORT PROJECT JSON<input id="import-json" type="file" accept="application/json,.json"></label>
-          <div class="lod-distance-box"><div class="distance-box-title"><span class="pulse-icon">◌</span><strong>Distance LOD preview</strong></div><p>Switch levels with a simple threshold + hysteresis policy.</p><div class="distance-result"><span>SELECTED</span><b id="auto-lod">LOD0</b><span id="threshold-hint">0–20 m · detailed</span></div><small>Illustrative selection policy. Not an engine integration.</small></div>
-          <div class="output-note"><span>ⓘ</span><span>All geometry is generated locally in this browser. No external assets or services are loaded.</span></div>
-        </aside>
-      </section>
-
-      <section class="bottom-grid"><article class="info-card panel"><span class="info-number">01</span><div><div class="eyebrow">SCOPE</div><h3>Procedural, not botanical</h3><p>Four synthetic families: broadleaf trees, conifers, shrubs and grass clumps. This is a geometry experiment, not species identification or a validated botanical model.</p></div></article><article class="info-card panel"><span class="info-number">02</span><div><div class="eyebrow">MATERIALS</div><h3>Procedural color groups</h3><p>Bark, branches, leaves and grass are separate mesh groups with generated colors. Leaf cards are opaque geometry; there are no remote or historical textures.</p></div></article><article class="info-card panel"><span class="info-number">03</span><div><div class="eyebrow">LOD</div><h3>Measured geometry reduction</h3><p>LOD0–LOD2 reduce actual generated geometry. Silhouette similarity is not formally scored and no frame-rate improvement is claimed.</p></div></article></section>
-    </main>
-    <footer><span>FLORAFORGE <b>·</b> ELITO PAVI</span><span>METRIC UNITS · LOCAL PROCESSING · NO EXTERNAL CONNECTIONS</span></footer>
-  </div>
-  <dialog id="about-dialog"><form method="dialog"><button class="dialog-close" aria-label="Close">×</button><div class="eyebrow">ABOUT THIS EXPERIMENT</div><h2>FloraForge</h2><p>Browser-based procedural vegetation geometry with deterministic seeds and three measurable LODs. Historical FloraForge-related materials informed the problem context only; this implementation uses new synthetic geometry and does not reuse private historical assets or code.</p><ul><li>Not botanically validated.</li><li>Triangle counts are not a performance benchmark.</li><li>LODs are independent GLB files; game-engine LOD behavior has not been tested.</li><li>Public repository; no license has been applied.</li></ul><button class="primary-button dialog-ok">UNDERSTOOD</button></form></dialog>
+  <header class="masthead"><a href="https://elitoow.github.io/beyond-systems-portfolio/" class="back">Elito Pavi <span>↗</span></a><span class="issue">Independent technology study / 01</span></header>
+  <main>
+    <section class="opening"><p class="kicker">BLENDER · PROCEDURAL VEGETATION · 0.2.1</p><h1>Flora<br><i>Forge.</i></h1><p class="dek">A procedural plant-generation study built around repeatable specimens, a compact review library and an inspectable Blender workflow.</p><p class="status">TEXT-ONLY CASE STUDY <span>·</span> SOURCE AND ASSET RIGHTS UNDER REVIEW</p></section>
+    <section class="story-grid"><div class="lead"><p class="section-no">01 / PURPOSE</p><h2>Make variation repeatable.</h2></div><div class="copy"><p>The EP-05.3 candidate explores a practical way to generate and review stylized vegetation in Blender. A species and seed define a specimen, so forms can be regenerated and compared instead of relying on one-off modeling.</p><p>The package documents 110 procedural LOD0 forms, 110 compact review renders and ten regional sheets. These are procedural visual interpretations; they are not botanical scans or validated reconstructions.</p></div></section>
+    <section class="facts" aria-label="Recorded scope"><div><strong>110</strong><span>procedural forms in the candidate library</span></div><div><strong>10</strong><span>regional review sheets in the private package</span></div><div><strong>5.3.1</strong><span>Blender version recorded as tested</span></div></section>
+    <section class="story-grid ruled"><div class="lead"><p class="section-no">02 / MY ROLE</p><h2>Direction, recovery and review.</h2></div><div class="copy"><p>Elito Pavi defined the recovery and review scope, selected materials for the EP-05.3 candidate and prepared its evidence and limitations for evaluation. The available records do not establish sole authorship or contributor rights for the generator and its assets, so this page makes no such claim.</p><p>Development used AI assistance under owner direction. The records support describing the candidate and its recorded validation; they do not support attributing every implementation detail to manual coding by the owner.</p></div></section>
+    <section class="technical"><div><p class="section-no">03 / TECHNICAL RECORD</p><h2>What the package documents</h2></div><ul><li>Blender add-on candidate with deterministic procedural generation</li><li>LOD0 specimen generation and a separate GLB review library</li><li>110 compact renders and ten regional sheets in the private review archive</li><li>Blender 5.3.1 recorded as the only tested version</li></ul></section>
+    <section class="limits"><p class="section-no">04 / LIMITS &amp; RIGHTS</p><p>Species forms are visual interpretations, not botanical references. The candidate is not presented as game-runtime optimized; no runtime LOD chain, impostors, colliders or wind system are documented. Quality varies between forms.</p><p>The review package grants no license. Ownership and contributor rights for the Blender source and generated materials remain unresolved. Private gallery images, models and source are therefore withheld here. No image has been cleared for this public presentation.</p><p>The separate public browser repository is an independent implementation and is not evidence that it corresponds to the EP-05.3 Blender candidate.</p></section>
+    <footer><span>FloraForge Definitive Blender Edition / EP-05.3</span><a href="https://github.com/Elitoow/floraforge">Repository history ↗</a></footer>
+  </main>
 </body>
 </html>
