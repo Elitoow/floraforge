@@ -2,7 +2,7 @@
 
 **A browser-based procedural vegetation generation, LOD visualization and geometry toolkit for game development.**
 
-FloraForge is an experimental PAVI Lab project. It creates real tree, shrub, and grass geometry locally in the browser from deterministic parameters and a seed. It provides three measurable mesh LODs per specimen and exports independent GLB files plus a re-importable JSON project.
+FloraForge is an experimental browser tool for procedural vegetation. It generates tree, shrub, and grass geometry locally from deterministic parameters and a seed. Each specimen has three measurable mesh LODs; the tool exports independent GLB files and a re-importable JSON project.
 
 ## Run locally
 
@@ -60,7 +60,7 @@ This is an independent synthetic implementation. The browser runtime has no thir
 
 ## Português brasileiro
 
-O FloraForge é uma ferramenta experimental privada do PAVI Lab para gerar geometria procedural de vegetação no navegador. Árvores de folhas largas, coníferas, arbustos e touceiras de gramíneas são gerados com seed determinística, dimensões em metros e três níveis geométricos LOD. Cada LOD pode ser exportado como GLB; os parâmetros podem ser salvos e reimportados como JSON.
+O FloraForge é uma ferramenta experimental de navegador para gerar geometria procedural de vegetação. Árvores, arbustos e gramíneas usam parâmetros e seed determinísticos, dimensões em metros e três níveis geométricos LOD. Cada LOD pode ser exportado como GLB; os parâmetros podem ser salvos e reimportados como JSON.
 
 Captura real do Chromium: `captures/03h03-broadleaf.png`.
 
