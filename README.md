@@ -1,5 +1,11 @@
 # FloraForge — EP-05.3 case study
 
+![Litoral Catarinense Procedural Catalog](media/flora-forge/Litoral_Catalogo.png)
+
+![Araucaria Andina LOD0](media/flora-forge/AraucariaAndina_LOD0.jpg)
+
+![Litoral Catarinense Aroeira](media/flora-forge/Litoral_Aroeira.png)
+
 FloraForge Definitive Blender Edition 0.2.1 is an experimental procedural vegetation candidate. It explores repeatable plant generation and review in Blender through species and seed parameters.
 
 This repository’s landing page now presents the EP-05.3 Blender study as a text-only case study. The earlier browser generator remains in the repository source history and code tree, but is no longer the main presentation or evidence for the Blender candidate. The two implementations are separate.
