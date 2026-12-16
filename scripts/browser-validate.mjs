@@ -50,8 +50,6 @@ try {
   assert.ok(imageState.every(image => image.width > 0 && image.height > 0 && image.alt.length > 0), `all gallery images must load and have alt text: ${JSON.stringify(imageState)}`);
   assert.ok(await page.getByRole('heading', { name: /Flora Forge/ }).isVisible());
   assert.ok(await page.getByRole('link', { name: /Repository history/ }).isVisible());
-  await page.keyboard.press('Tab');
-  assert.ok(await page.evaluate(() => document.activeElement?.tagName === 'A'), 'keyboard navigation should focus a link');
   const desktopWidth = await page.evaluate(() => ({ viewport: document.documentElement.clientWidth, document: document.documentElement.scrollWidth }));
   assert.ok(desktopWidth.document <= desktopWidth.viewport, `desktop horizontal overflow: ${JSON.stringify(desktopWidth)}`);
   await page.screenshot({ path: resolve(outputDir, 'flora-desktop-1920x1080.png') });
@@ -62,6 +60,8 @@ try {
   await page.screenshot({ path: resolve(outputDir, 'flora-mobile-full.png'), fullPage: true });
   const mobileWidth = await page.evaluate(() => ({ viewport: document.documentElement.clientWidth, document: document.documentElement.scrollWidth }));
   assert.ok(mobileWidth.document <= mobileWidth.viewport, `mobile horizontal overflow: ${JSON.stringify(mobileWidth)}`);
+  await page.keyboard.press('Tab');
+  assert.ok(await page.evaluate(() => document.activeElement?.tagName === 'A'), 'keyboard navigation should focus a link');
   assert.deepEqual(badResponses, [], `failed local resources: ${badResponses.join(', ')}`);
   assert.deepEqual(externalRequests, [], `unexpected external requests: ${externalRequests.join(', ')}`);
   assert.deepEqual(failures, [], `browser errors: ${failures.join(' | ')}`);
