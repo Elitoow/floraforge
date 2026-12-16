@@ -45,7 +45,7 @@ try {
   assert.equal(response?.status(), 200, 'the FloraForge case study should load');
   assert.equal(await page.title(), 'FloraForge — Elito Pavi');
   assert.equal(await page.locator('.gallery img').count(), 4, 'the gallery should contain four selected renders');
-  await page.locator('.gallery img').evaluateAll(images => images.map(image => image.decode()));
+  await page.locator('.gallery img').evaluateAll(async images => { await Promise.all(images.map(image => image.decode())); });
   const imageState = await page.locator('.gallery img').evaluateAll(images => images.map(image => ({ src: image.getAttribute('src'), width: image.naturalWidth, height: image.naturalHeight, alt: image.alt })));
   assert.ok(imageState.every(image => image.width > 0 && image.height > 0 && image.alt.length > 0), `all gallery images must load and have alt text: ${JSON.stringify(imageState)}`);
   assert.ok(await page.getByRole('heading', { name: /Flora Forge/ }).isVisible());
