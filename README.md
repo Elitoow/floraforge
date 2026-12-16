@@ -16,9 +16,17 @@ Elito Pavi defined the recovery and review scope, selected evidence for the cand
 
 The candidate is not presented as game-runtime optimized. The package does not document a runtime LOD chain, impostors, colliders or wind system. Quality varies between forms.
 
-The EP-05.3 review package grants no license. Rights for the Blender source and generated resources remain unresolved. Private renders, models and source are not included in this public presentation. The existing repository [LICENSE](LICENSE) applies to the separate browser implementation and its explicitly documented scope; it does not grant rights to EP-05.3 material.
+The owner authorized publication of selected generated renders. The EP-05.3 provenance record reports generated materials and maps, with no imported third-party image or texture files found in its package audit. This page includes four selected renders only; it does not distribute Blender source, GLBs, texture files or the complete model library. Ownership and contributor rights for the Blender source remain unresolved. The existing repository [LICENSE](LICENSE) applies to the separate browser implementation and does not grant rights to EP-05.3 code or assets.
+
+Selected image paths, source hashes and the rights basis are listed in [gallery media credits](docs/MEDIA_CREDITS.md).
 
 The earlier browser implementation and its records remain available in this repository for now. This showcase does not claim that it corresponds to or validates the Blender edition.
+
+The GitHub Pages deployment workflow is manual. It stages only this case-study page, its stylesheet and selected renders.
+
+## Selected renders
+
+The landing page displays four images from `media/flora-forge/`, selected from the EP-05.3 review package. The Nopal image is included with its known angular-pad limitation identified in the caption. The images show procedural interpretations, not botanical validation.
 
 ## Links
 
