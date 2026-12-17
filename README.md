@@ -34,6 +34,14 @@ The GitHub Pages deployment workflow is manual. It stages only this case-study p
 
 The landing page displays four images from `media/flora-forge/`, selected from the EP-05.3 review package. The Nopal image is included with its known angular-pad limitation identified in the caption. The images show procedural interpretations, not botanical validation.
 
+## Project History
+
+- **Public release:** repository created 2026-12-07.
+- **Lineage:** Earlier local vegetation generators exist; the public browser implementation is new and reused no code from them. The EP-05.3 Blender study is a separate candidate. Original dates are not verified.
+- **Last verified push:** 2026-12-16. Status: experimental.
+- **Development and AI assistance:** Most code was generated with AI coding assistants (including Codex, ChatGPT and Claude) under the owner's direction; some parts were written by the owner. Line-by-line authorship is not claimed. Owner's contribution: requirements, technical direction, domain knowledge, testing, quality evaluation, integration and decisions.
+- **Limits:** Experimental; limitations and negative results are kept in the docs.
+
 ## Links
 
 - [Independent browser implementation repository](https://github.com/Elitoow/floraforge)
